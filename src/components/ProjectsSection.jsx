@@ -2,9 +2,14 @@ import { useState } from "react";
 import { listProyek } from "../data";
 import ProjectModal from "./ProjectModal";
 
+const INITIAL_COUNT = 9;
+
 const ProjectsSection = () => {
   const [modalOpen, setModalOpen] = useState(false);
   const [currentProyek, setCurrentProyek] = useState(null);
+  const [showAll, setShowAll] = useState(false);
+
+  const visibleProyek = showAll ? listProyek : listProyek.slice(0, INITIAL_COUNT);
 
   const openModal = (proyek) => {
     setCurrentProyek(proyek);
@@ -27,7 +32,7 @@ const ProjectsSection = () => {
         </div>
 
         <div className="grid lg:grid-cols-3 sm:grid-cols-2 grid-cols-1 gap-6">
-          {listProyek.map((proyek) => (
+          {visibleProyek.map((proyek) => (
             <div
               key={proyek.id}
               className="glass-card overflow-hidden group"
@@ -90,6 +95,18 @@ const ProjectsSection = () => {
             </div>
           ))}
         </div>
+
+        {/* Show more / less */}
+        {listProyek.length > INITIAL_COUNT && (
+          <div className="text-center mt-10">
+            <button
+              onClick={() => setShowAll(!showAll)}
+              className="btn-primary"
+            >
+              {showAll ? "Sembunyikan" : "Selengkapnya"}
+            </button>
+          </div>
+        )}
       </div>
 
       {/* Modal */}

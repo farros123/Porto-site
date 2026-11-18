@@ -179,6 +179,14 @@ import Proyek4 from "/assets/proyek/uiuxguru.jpg";
 import Proyek5 from "/assets/proyek/manageweb.png";
 import Proyek6 from "/assets/proyek/projek.jpg";
 
+import Agent1 from "/assets/proyek/agentwa1.png";
+import Agent2 from "/assets/proyek/agentwa2.png";
+import Agent3 from "/assets/proyek/agentwa3.png";
+import Loginai from "/assets/proyek/loginaiwa.png";
+import Presensi1 from "/assets/proyek/presensi.png";
+import Presensi2 from "/assets/proyek/presensi2.png";
+
+
 import Medtech1 from "/assets/proyek/medtechpreview1.jpg";
 import Medtech2 from "/assets/proyek/medtechpreview2.jpg";
 import Medtech3 from "/assets/proyek/medtechpreview3.jpg";
@@ -394,6 +402,31 @@ export const listProyek = [
     tools: ["Vscode", "Vite", "HTML", "CSS", "Javascript", "ReactJs"],
     preview: "https://chess-react-9biv.vercel.app/",
     dad: "1700",
+  },
+  {
+    id: 16,
+    gambar: Loginai,
+    nama: "Agent WA",
+    desk: "Platform blast pesan dan agen AI berbasis WhatsApp dengan frontend React.js dan backend Golang. Mengintegrasikan beberapa model AI melalui OpenRouter, dengan Gemini sebagai model utama dan rotasi otomatis ke model lain saat batas penggunaan tercapai, sehingga agen tetap dapat merespons pesan tanpa terputus.",
+    tools: ["Vscode", "Python", "HTML", "Golang", "JavaScript", "ReactJs"],
+    preview: [
+      Loginai,
+      Agent1,
+      Agent2,
+      Agent3,
+    ],
+    dad: "1800",
+  },
+  {
+    id: 17,
+    gambar: Presensi1,
+    nama: "Presensi Kelas",
+    desk: "Sistem informasi presensi kelas berbasis web untuk menggantikan pencatatan kehadiran manual. Project ini mencakup manajemen kelas dan peserta, pencatatan kehadiran, serta rekap laporan kehadiran guna mempermudah pemantauan dan meningkatkan efisiensi administrasi.",
+    tools: ["Vscode", "Python", "HTML", "Golang", "JavaScript", "ReactJs"],
+    preview: [
+      Presensi2,
+    ],
+    dad: "1800",
   },
 ];
 
