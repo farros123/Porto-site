@@ -177,7 +177,7 @@ import Proyek2 from "/assets/proyek/uiuxproject1.jpg";
 import Proyek3 from "/assets/proyek/uiuxtravl.jpg";
 import Proyek4 from "/assets/proyek/uiuxguru.jpg";
 import Proyek5 from "/assets/proyek/manageweb.png";
-import Proyek6 from "/assets/proyek/projek.jpg";
+import Proyek6 from "/assets/proyek/penyewaan1.png";
 
 import Agent1 from "/assets/proyek/agentwa1.png";
 import Agent2 from "/assets/proyek/agentwa2.png";
@@ -210,15 +210,10 @@ import Inatravel6 from "/assets/proyek/Inatravel6.jpg";
 import Uiuxcourse1 from "/assets/proyek/uiuxcourse1.jpg";
 import Uiuxcourse2 from "/assets/proyek/uiuxcourse2.jpg";
 
-import SIP1 from "/assets/proyek/penyewaan1.jpg";
-import SIP2 from "/assets/proyek/penyewaan2.jpg";
-import SIP3 from "/assets/proyek/penyewaan3.jpg";
-import SIP4 from "/assets/proyek/penyewaan4.jpg";
-import SIP5 from "/assets/proyek/penyewaan5.jpg";
-import SIP6 from "/assets/proyek/penyewaan6.jpg";
-import SIP7 from "/assets/proyek/penyewaan7.jpg";
-import SIP8 from "/assets/proyek/penyewaan8.jpg";
-import SIP9 from "/assets/proyek/penyewaan9.jpg";
+import SIP1 from "/assets/proyek/penyewaan1.png";
+import SIP2 from "/assets/proyek/penyewaan2.png";
+import SIP3 from "/assets/proyek/penyewaan3.png";
+import SIP4 from "/assets/proyek/penyewaan4.png";
 
 import ML1 from "/assets/proyek/AQIcategories.png";
 import ML2 from "/assets/proyek/AQIdistribution.png"
@@ -342,7 +337,7 @@ export const listProyek = [
     nama: "Sistem Informasi Penyewaan",
     desk: "Sistem informasi penyewaan alat berat berbasis web untuk menggantikan proses manual. Project ini mencakup manajemen pelanggan, alat berat, transaksi sewa, perhitungan biaya, dan laporan otomatis guna meningkatkan efisiensi operasional.",
     tools: ["Vscode", "PHP", "HTML", "CSS", "Javascript", "Laravel"],
-    preview: [SIP1, SIP2, SIP3, SIP4, SIP5, SIP6, SIP7, SIP8, SIP9],
+    preview: [SIP1, SIP2, SIP3, SIP4],
     dad: "1000",
     github: "https://github.com/farros123/Laravel-Kontruksi",
   },
